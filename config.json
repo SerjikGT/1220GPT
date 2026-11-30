@@ -1,0 +1,15 @@
+{
+    "theme": "dark",
+    "default_model": "evilgpt",
+    "wake_words": [
+        "12 20",
+        "gpt",
+        "gpt-\u0448\u0438\u0447\u043a\u0430",
+        "\u0434\u0435\u043c\u043e\u043d",
+        "\u0431\u043e\u0433"
+    ],
+    "auto_learn": true,
+    "voice_enabled": true,
+    "security": "high",
+    "update_url": "https://raw.githubusercontent.com/your_github_username/1220GPT/main/main.py"
+}
